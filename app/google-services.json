@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "49440105348",
+    "firebase_url": "https://rifaapp-a5e39-default-rtdb.firebaseio.com",
+    "project_id": "rifaapp-a5e39",
+    "storage_bucket": "rifaapp-a5e39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49440105348:android:c535bdd7e3804614f633d1",
+        "android_client_info": {
+          "package_name": "com.example.rifa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlKJFKKyHv5mfIEKgDMyCkF0lYWVO45n0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
