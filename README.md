@@ -30,7 +30,7 @@
 
 ## 🔐 Primeros Pasos e Inicio de Sesión
 
-1. **Ingresar con un perfil existente:** Al abrir la app por primera vez, escribe tu **usuario alfanumérico** (por ejemplo, el perfil principal `admin123`) para acceder a tu tablero.
+1. **Ingresar con un perfil existente:** Al abrir la app por primera vez, escribe tu **usuario alfanumérico** para acceder a tu tablero.
 2. **Crear un nuevo usuario:** Si deseas administrar una rifa independiente, selecciona la opción de crear nuevo usuario e ingresa un nombre alfanumérico único. Cada perfil mantiene sus propios números, participantes y cuentas completamente aislados.
 3. **Persistencia de sesión:** La aplicación recordará tu sesión automáticamente cada vez que salgas y vuelvas a entrar.
 4. **Cerrar sesión:** Si deseas cambiar de perfil, pulsa el ícono de **Configuración (engranaje)** y selecciona **Cerrar sesión**. Tus datos permanecerán guardados de forma segura para cuando vuelvas a ingresar.
